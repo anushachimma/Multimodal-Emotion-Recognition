@@ -1,0 +1,5 @@
+Model Variant	Test Accuracy
+----------------------------------------
+Speech-only	0.2940
+Text-only	0.1429
+Fusion (Speech+Text)	0.9643

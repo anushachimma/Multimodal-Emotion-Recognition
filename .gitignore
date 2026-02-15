@@ -1,0 +1,35 @@
+# ----- Data (do not push TESS dataset - too large) -----
+data/tess/
+data/TESS/
+data/*.csv
+*.wav
+
+# ----- Model checkpoints (large .pt files) -----
+models/speech_pipeline/checkpoints/
+models/text_pipeline/checkpoints/
+models/fusion_pipeline/checkpoints/
+*.pt
+*.pth
+
+# ----- Python -----
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env/
+
+# ----- IDE / OS -----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ----- Optional: keep Results but ignore large outputs if any -----
+# Results/*.pdf
+# Uncomment above if PDF is large and you host it elsewhere

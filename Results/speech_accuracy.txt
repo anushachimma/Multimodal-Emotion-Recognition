@@ -1,0 +1,24 @@
+Speech-only test accuracy: 0.2940
+
+                   precision    recall  f1-score   support
+
+            angry     0.0000    0.0000    0.0000       120
+          disgust     0.0000    0.0000    0.0000       120
+             fear     1.0000    0.0083    0.0165       120
+            happy     0.2246    0.9750    0.3651       120
+pleasant_surprise     1.0000    0.0083    0.0165       120
+          sadness     0.1356    0.0667    0.0894       120
+          neutral     0.4651    1.0000    0.6349       120
+
+         accuracy                         0.2940       840
+        macro avg     0.4036    0.2940    0.1603       840
+     weighted avg     0.4036    0.2940    0.1603       840
+
+Confusion matrix:
+[[  0   0   0 120   0   0   0]
+ [  0   0   0  41   0  35  44]
+ [  0   0   1 119   0   0   0]
+ [  0   0   0 117   0   2   1]
+ [  0   0   0 103   1  14   2]
+ [  0   0   0  21   0   8  91]
+ [  0   0   0   0   0   0 120]]
